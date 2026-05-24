@@ -8,7 +8,7 @@ export default function Nav() {
 
       <div className={styles.links}>
         <a href="/">Home</a>
-        <a href="#projects">Projects</a>
+        {/* <a href="#projects">Projects</a> */}
         <a href="/contact">Contact</a>
       </div>
     </nav>
