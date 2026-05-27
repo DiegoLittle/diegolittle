@@ -1,0 +1,42 @@
+.cursor {
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 9999;
+  pointer-events: none;
+  transition: transform 0.08s ease;
+}
+
+.dot {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--accent);
+  position: absolute;
+  transform: translate(-50%, -50%);
+  transition: width 0.2s, height 0.2s, background 0.2s;
+}
+
+.ring {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid rgba(200, 240, 224, 0.5);
+  position: absolute;
+  transform: translate(-50%, -50%);
+  transition: width 0.3s, height 0.3s, opacity 0.3s, border-color 0.3s;
+}
+
+:global(body:has(a:hover)) .dot,
+:global(body:has(button:hover)) .dot {
+  width: 12px;
+  height: 12px;
+  background: var(--accent2);
+}
+
+:global(body:has(a:hover)) .ring,
+:global(body:has(button:hover)) .ring {
+  width: 54px;
+  height: 54px;
+  border-color: rgba(240, 200, 224, 0.7);
+}

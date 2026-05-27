@@ -1,15 +1,7 @@
-import FeatureGrid from "@/components/FeatureGrid";
-import Footer from "@/components/Footer";
-import Hero from "@/components/Hero";
-import Nav from "@/components/Nav";
+import Design2 from "./components/Design2/Design2";
 
 export default function Page() {
   return (
-    <div className="container">
-      <Nav />
-      <Hero />
-      <FeatureGrid />
-      <Footer />
-    </div>
+    <Design2 />
   );
 }

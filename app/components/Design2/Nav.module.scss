@@ -1,0 +1,52 @@
+.nav {
+  position: fixed;
+  top: 24px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 100;
+  padding: 12px 32px;
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  animation: fadeDown 0.8s ease both;
+}
+
+.logo {
+  font-family: var(--font-cormorant, 'Cormorant Garamond'), serif;
+  font-size: 1.25rem;
+  font-weight: 300;
+  letter-spacing: 0.05em;
+  color: var(--text);
+  text-decoration: none;
+}
+
+.links {
+  display: flex;
+  gap: 32px;
+
+  a {
+    font-size: 0.7rem;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+    color: var(--text-dim);
+    text-decoration: none;
+    transition: color 0.2s;
+
+    &:hover { color: var(--text); }
+  }
+}
+
+.cta {
+  font-size: 0.7rem;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  padding: 8px 20px;
+  border-radius: 100px;
+  background: rgba(200, 240, 224, 0.12);
+  border: 1px solid rgba(200, 240, 224, 0.3);
+  color: var(--accent);
+  text-decoration: none;
+  transition: background 0.2s, border-color 0.2s;
+
+  &:hover { background: rgba(200, 240, 224, 0.2); }
+}

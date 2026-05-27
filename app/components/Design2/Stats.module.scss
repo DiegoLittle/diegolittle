@@ -1,0 +1,30 @@
+.stats {
+  padding: 0 40px 80px;
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  flex-wrap: wrap;
+  animation: fadeUp 1s ease 0.5s both;
+}
+
+.card {
+  padding: 24px 36px;
+  text-align: center;
+  min-width: 160px;
+}
+
+.num {
+  font-family: var(--font-cormorant, 'Cormorant Garamond'), serif;
+  font-size: 3rem;
+  font-weight: 300;
+  line-height: 1;
+  color: var(--text);
+}
+
+.label {
+  font-size: 0.6rem;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--text-dim);
+  margin-top: 6px;
+}

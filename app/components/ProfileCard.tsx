@@ -7,7 +7,7 @@ export default function ProfileCard() {
       <div className={styles.avatar}>D</div>
 
       <h2>Diego Little</h2>
-      <span>Frontend Developer</span>
+      <span>Full-Stack Developer</span>
 
       <div className={styles.stats}>
         <div>
